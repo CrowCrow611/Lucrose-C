@@ -1,0 +1,25 @@
+// hack club stuff to buy
+let date DD-MM-YYYY;
+program StarDance
+    {1} XBOX Series S
+        (p) 2802;
+        (c) 1;
+        (pri) 3;
+    {2} Mac Mini:
+        (p) 1;
+        (c) 1;
+        (pri) 2;
+    {3} Pump:
+        (p) 20000;
+        (c) 1;
+        (pri) 1;      
+    {4} hapala:
+        (p) 10;
+        (c) 100;
+        (h) 2;
+program maneuuta
+    {1} Jack Fruit:
+        (p) 5000;
+        (c) 10;
+        (h) 5;
+        (pri) 1;
